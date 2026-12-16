@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0220-contains-duplicate-iii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0220-contains-duplicate-iii) |
 | [0229-majority-element-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0274-h-index) |
+| [0295-find-median-from-data-stream](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0295-find-median-from-data-stream) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0761-special-binary-string](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0761-special-binary-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0165-compare-version-numbers) |
 | [0287-find-the-duplicate-number](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
+| [0295-find-median-from-data-stream](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0295-find-median-from-data-stream) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Binary Search
 |  |
@@ -502,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0264-ugly-number-ii) |
+| [0295-find-median-from-data-stream](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0295-find-median-from-data-stream) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -751,6 +754,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
+| [0295-find-median-from-data-stream](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0295-find-median-from-data-stream) |
 | [1357-apply-discount-every-n-orders](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
 ## Least Common Multiple
 |  |
@@ -794,4 +798,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0274-h-index) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
