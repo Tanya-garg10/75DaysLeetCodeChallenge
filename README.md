@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0282-expression-add-operators](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0282-expression-add-operators) |
 | [0290-word-pattern](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0290-word-pattern) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0301-remove-invalid-parentheses) |
 | [0306-additive-number](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0306-additive-number) |
 | [0761-special-binary-string](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0761-special-binary-string) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0257-binary-tree-paths](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Depth-First Search
 |  |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0130-surrounded-regions) |
 | [0210-course-schedule-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
 | [0257-binary-tree-paths](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
@@ -214,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0130-surrounded-regions) |
 | [0210-course-schedule-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
 | [0279-perfect-squares](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0279-perfect-squares) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -230,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0257-binary-tree-paths](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Array
 |  |
@@ -766,6 +771,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0295-find-median-from-data-stream) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1357-apply-discount-every-n-orders](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
 ## Least Common Multiple
 |  |
