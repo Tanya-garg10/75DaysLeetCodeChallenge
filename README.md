@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0220-contains-duplicate-iii) |
 | [0221-maximal-square](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0221-maximal-square) |
+| [0228-summary-ranges](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/0240-search-a-2d-matrix-ii) |
