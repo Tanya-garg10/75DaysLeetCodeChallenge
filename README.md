@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -499,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Tanya-garg10/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
